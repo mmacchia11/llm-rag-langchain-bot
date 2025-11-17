@@ -1,0 +1,16 @@
+# Python venv
+venv/
+.env
+*.env
+__pycache__/
+*.pyc
+
+# Editor configs
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+
+# LangChain cache (si lo usaras más adelante)
+.cache/
